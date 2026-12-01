@@ -7,7 +7,7 @@
 <p align="center">
   <img src="preview/flower-gift-box.png" alt="Flower Gift Box Cover" width="260" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="preview/flower-gift-box.gif" alt="Flower Gift Box Animation Preview" width="160" />
+  <img src="preview/flower-gift-box.gif" alt="Flower Gift Box Voice Room Animation Preview" width="210" />
 </p>
 
 ---
@@ -88,7 +88,7 @@ shasum -a 256 -c SHA256SUMS.txt
 如果你的语聊房 / 直播 / 虚拟社交产品或外包项目需要**直接可商用的现货无水印礼物库**：
 
 - **新建 APP 开服礼物基础包**：一次配齐开服所需全梯度现成礼物（破冰日常 / 互动升温 / 高能排面 / 大 R 压轴），支持有声 **SVGA + VAP 双格式**（或按需适配 YYEVA / AlphaPlayer / PAG）整包交付、商用授权清晰、**支持企业公对公与开具发票** → [查看新建 APP 礼物基础包](https://liwu.live/starter-pack/)
-- **145+ 款现货礼物商城在线预览**：按分类、档位与海外主题自由选款 → [访问 LIWU.LIVE 礼物商城](https://liwu.live/)
+- **现货商用礼物商城在线预览**：按分类、档位与海外主题自由选款 → [访问 LIWU.LIVE 礼物商城](https://liwu.live/)
 
 ---
 
