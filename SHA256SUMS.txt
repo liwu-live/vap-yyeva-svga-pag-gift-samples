@@ -1,0 +1,5 @@
+7dd5e1bea757464f7624d3b75e0f58f7157abee1eec63e83d65ce2bd007f410d  samples/vap/flower-gift-box-vap.mp4
+bca5b281922f6042e7c85c9b37b13b587e811b8f47f38459b4483670090e40d6  samples/yyeva/flower-gift-box-yyeva.mp4
+6f0545bce4b868a4c6a6463c2301cd274e7a47716c34681fb5063d270dc90af4  samples/alphaplayer/flower-gift-box-alphaplayer.mp4
+4015cda3438712aea96780c18d19e7e8fa5d4ac1d225321ba2477928285ac24d  samples/svga/flower-gift-box.svga
+2e82fa5e66e275c4d8b2dcf3850671c1e95ff0d7667236eca300f4795e65ece5  samples/pag/flower-gift-box.pag
