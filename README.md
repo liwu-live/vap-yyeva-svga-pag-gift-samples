@@ -36,7 +36,7 @@
 | **VAP**（腾讯） | `samples/vap/flower-gift-box-vap.mp4` + `vapc.json` | **1.24 MB**（1.18 MiB） | `1136 × 1632` · 30 fps / 110 帧 · 3.71 s · 有声 | MP4 双通道（左彩右上半幅灰）+ 内嵌原生 `vapc` box 与配套 `vapc.json` | [Tencent/vap](https://github.com/Tencent/vap) |
 | **YYEVA**（YY） | `samples/yyeva/flower-gift-box-yyeva.mp4` | **0.68 MB**（0.65 MiB） | `1500 × 1624` · 30 fps / 110 帧 · 3.69 s · 有声 | MP4 双通道（**左彩右灰**）+ `moov/udta/meta` 写入 `yyeffectmp4json` 压缩 Base64 元数据（`isEffect: 0` 纯透明模式） | [yylive/YYEVA](https://github.com/yylive/YYEVA) |
 | **AlphaPlayer**（字节） | `samples/alphaplayer/flower-gift-box-alphaplayer.mp4` + `config.json` | **0.68 MB**（0.65 MiB） | `1500 × 1624` · 30 fps / 110 帧 · 3.69 s · 有声 | MP4 双通道（**左灰右彩**分屏）+ 外置标准 `config.json` | [bytedance/AlphaPlayer](https://github.com/bytedance/AlphaPlayer) |
-| **SVGA** | `samples/svga/flower-gift-box.svga` | **19.21 MB**（18.32 MiB） | SVGA `2.1.0` · `750 × 1624` · 15 fps / 55 帧 · 3.67 s · 有声 | 位图帧序列打包容器，历史语聊源码默认内置率最高 | [svga/SVGAPlayer-Web](https://github.com/svga/SVGAPlayer-Web) |
+| **SVGA** | `samples/svga/flower-gift-box.svga` | **9.98 MB**（9.52 MiB） | SVGA `2.1.0` · `750 × 1624` · 15 fps / 55 帧 · 3.67 s · 有声 | 位图帧序列打包容器（局部主体水印，透明背景无水印污染），历史语聊源码默认内置率最高 | [svga/SVGAPlayer-Web](https://github.com/svga/SVGAPlayer-Web) |
 | **PAG**（腾讯） | `samples/pag/flower-gift-box.pag` | **6.22 MB**（5.93 MiB） | `750 × 1624` · 30 fps / 110 帧 · 3.67 s · 静音 | 私有高效动画容器，还原度高且支持端上动态文本/图片替换 | [Tencent/libpag](https://github.com/Tencent/libpag) |
 
 > 注：以上为同款 `GFT-000031 v002` 样本的原始单文件体积（非压缩包体积）。不同动效复杂度、编码码率与是否包含 3D 粒子都会影响最终体积，建议在目标中低端真机上直接实测。
@@ -77,7 +77,7 @@ shasum -a 256 -c SHA256SUMS.txt
    - `flower-gift-box-alphaplayer.mp4`（`1500 × 1624`）：**左灰右彩**（左半 `[0,0,750,1624]` 为 Alpha 遮罩，右半 `[750,0,750,1624]` 为 RGB）
 2. **现有语聊源码选 SVGA 还是 VAP / YYEVA / AlphaPlayer？**  
    - 源码已内置 SVGA 且追求最快冷启动上线：可直接用 SVGA，但需关注复杂 3D 大礼物的文件体积与低端机内存峰值；
-   - 需要高频上新大礼物并控制 CDN 流量与包体积：建议优先评估 **VAP / YYEVA / AlphaPlayer**——以本样本为例，MP4 双通道方案仅 `0.68–1.24 MB`，相比 SVGA 的 `19.21 MB` 体积缩小约 15–28 倍。
+   - 需要高频上新大礼物并控制 CDN 流量与包体积：建议优先评估 **VAP / YYEVA / AlphaPlayer**——以本样本为例，MP4 双通道方案仅 `0.68–1.24 MB`，相比 SVGA 的 `9.98 MB` 体积缩小约 8–14 倍。
 3. **测试重点建议**  
    建议直接拿计划覆盖的**中低端 Android 机型**与主流 iOS 机型实测：首帧出图耗时、连续播放 5 次后的内存回收、音画同步以及透明边缘是否有黑边或闪烁（注意本包 `PAG` 为静音版，测试音频同步请用 VAP / YYEVA / AlphaPlayer / SVGA）。
 
